@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 40px;
+}
+
+
+#app {
+
+    max-width: 900px;
+    margin: auto;
+
+    background: white;
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.1);
+
+}
+
+
+h1 {
+
+    text-align: center;
+    color: #333;
+
+}
+
+form {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 30px;
+
+}
+
+
+input,
+select,
+button {
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    border: 1px solid #ccc;
+
+}
+
+
+button {
+
+    background: #2563eb;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+
+button:hover {
+
+    background: #1d4ed8;
+
+}
+
+
+.task-card {
+
+    border-left: 5px solid #2563eb;
+
+    background: #f8fafc;
+
+    padding: 15px;
+
+    margin-bottom: 15px;
+
+}
+
+.buttons {
+
+    margin-top: 15px;
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+.complete-btn {
+
+    background: #16a34a;
+
+    color: white;
+
+    border: none;
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+}
+
+.complete-btn:hover {
+
+    background: #15803d;
+
+}
+
+.delete-btn {
+
+    background: #dc2626;
+
+    color: white;
+
+    border: none;
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+}
+
+.delete-btn:hover {
+
+    background: #b91c1c;
+
+}
